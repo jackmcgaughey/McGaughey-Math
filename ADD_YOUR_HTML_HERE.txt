@@ -1,0 +1,3 @@
+Rename your single-file site to index.html and place it in this folder
+(replacing this file) before uploading — index.html is what makes the
+GitHub Pages live-demo URL work.
